@@ -581,6 +581,8 @@ def main(args):
         ):
             import copy
 
+import utils.transport
+import utils.session
             p_groups = copy.deepcopy(optimizer.param_groups)
             optimizer.load_state_dict(checkpoint["optimizer"])
             for pg, pg_old in zip(optimizer.param_groups, p_groups):

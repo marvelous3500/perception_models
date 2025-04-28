@@ -1,5 +1,4 @@
 *.pyc
-.vscode
 *.ipynb
 slurm-*.out
 wandb
@@ -8,3 +7,5 @@ data-gym-cache/*
 torchinductor_*/*
 tmp*/*
 apps/plm/dummy_datasets
+config.bat
+node_modules
